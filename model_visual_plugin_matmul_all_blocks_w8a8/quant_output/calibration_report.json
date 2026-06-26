@@ -1,0 +1,74 @@
+{
+  "calibrated_state": "./model_visual_plugin_matmul_all_blocks_w8a8/quant_output/calibrated_all_blocks.pth",
+  "fake_quant_weight": "./model_visual_plugin_matmul_all_blocks_w8a8/quant_output/fake_quant_weight.pth",
+  "quant_params_file": "./model_visual_plugin_matmul_all_blocks_w8a8/quant_output/quant_params_file",
+  "num_samples": 2,
+  "samples": [
+    {
+      "file": "/data/dahu/mlsys/MNN/transformers/llm/export/pytorch_visual_omc6_route_v1/model_visual_omc6_calib/calib_inputs/chunk_00_sample_000.npz",
+      "shapes": {
+        "hidden_states_in": [
+          1,
+          256,
+          1024
+        ],
+        "rotary_pos_emb": [
+          2,
+          256,
+          1,
+          64
+        ],
+        "attention_mask": [
+          1,
+          256,
+          256
+        ]
+      },
+      "dtypes": {
+        "hidden_states_in": "torch.float32",
+        "rotary_pos_emb": "torch.float32",
+        "attention_mask": "torch.float32"
+      }
+    },
+    {
+      "file": "/data/dahu/mlsys/MNN/transformers/llm/export/pytorch_visual_omc6_route_v1/model_visual_omc6_calib/calib_inputs/chunk_00_sample_001.npz",
+      "shapes": {
+        "hidden_states_in": [
+          1,
+          256,
+          1024
+        ],
+        "rotary_pos_emb": [
+          2,
+          256,
+          1,
+          64
+        ],
+        "attention_mask": [
+          1,
+          256,
+          256
+        ]
+      },
+      "dtypes": {
+        "hidden_states_in": "torch.float32",
+        "rotary_pos_emb": "torch.float32",
+        "attention_mask": "torch.float32"
+      }
+    }
+  ],
+  "act_bit": 8,
+  "input_unsigned_quant": true,
+  "weight_bit": 8,
+  "group_size": 128,
+  "export_scope": "all_blocks",
+  "block_start": 0,
+  "block_end": 23,
+  "num_total_blocks": 24,
+  "local_deepstack_count": 3,
+  "deepstack_global_indexes": [
+    5,
+    11,
+    17
+  ]
+}

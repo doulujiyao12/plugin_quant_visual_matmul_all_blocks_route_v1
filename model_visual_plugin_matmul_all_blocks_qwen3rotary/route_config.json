@@ -1,0 +1,26 @@
+{
+  "model": "/data/dahu/mlsys/MNN/transformers/llm/export/plugin_quant_visual_matmul_all_blocks_route_v1/model_visual_plugin_matmul_all_blocks_qwen3rotary/onnx/visual_all_blocks.onnx",
+  "input_shape": "hidden_states_in:1,256,1024;rotary_pos_emb:2,256,1,64;attention_mask:1,256,256",
+  "out_nodes": "hidden_states,deepstack_hidden_0,deepstack_hidden_1,deepstack_hidden_2",
+  "outputs": [
+    "hidden_states",
+    "deepstack_hidden_0",
+    "deepstack_hidden_1",
+    "deepstack_hidden_2"
+  ],
+  "inputs_order": [
+    "hidden_states_in",
+    "rotary_pos_emb",
+    "attention_mask"
+  ],
+  "export_scope": "all_blocks",
+  "block_start": 0,
+  "block_end": 23,
+  "num_total_blocks": 24,
+  "local_deepstack_count": 3,
+  "deepstack_global_indexes": [
+    5,
+    11,
+    17
+  ]
+}

@@ -1,0 +1,338 @@
+[
+  {
+    "chunk": 0,
+    "blocks": [
+      0,
+      3
+    ],
+    "sample_idx": 0,
+    "file": "./model_visual_plugin_matmul_all_blocks_calib_seq608/calib_inputs/chunk_00_sample_000.npz",
+    "source": "random",
+    "shapes": {
+      "hidden_states_in": [
+        1,
+        608,
+        1024
+      ],
+      "rotary_pos_emb": [
+        2,
+        608,
+        1,
+        64
+      ],
+      "attention_mask": [
+        1,
+        608,
+        608
+      ]
+    }
+  },
+  {
+    "chunk": 0,
+    "blocks": [
+      0,
+      3
+    ],
+    "sample_idx": 1,
+    "file": "./model_visual_plugin_matmul_all_blocks_calib_seq608/calib_inputs/chunk_00_sample_001.npz",
+    "source": "random",
+    "shapes": {
+      "hidden_states_in": [
+        1,
+        608,
+        1024
+      ],
+      "rotary_pos_emb": [
+        2,
+        608,
+        1,
+        64
+      ],
+      "attention_mask": [
+        1,
+        608,
+        608
+      ]
+    }
+  },
+  {
+    "chunk": 1,
+    "blocks": [
+      4,
+      7
+    ],
+    "sample_idx": 0,
+    "file": "./model_visual_plugin_matmul_all_blocks_calib_seq608/calib_inputs/chunk_01_sample_000.npz",
+    "source": "random",
+    "shapes": {
+      "hidden_states_in": [
+        1,
+        608,
+        1024
+      ],
+      "rotary_pos_emb": [
+        2,
+        608,
+        1,
+        64
+      ],
+      "attention_mask": [
+        1,
+        608,
+        608
+      ]
+    }
+  },
+  {
+    "chunk": 1,
+    "blocks": [
+      4,
+      7
+    ],
+    "sample_idx": 1,
+    "file": "./model_visual_plugin_matmul_all_blocks_calib_seq608/calib_inputs/chunk_01_sample_001.npz",
+    "source": "random",
+    "shapes": {
+      "hidden_states_in": [
+        1,
+        608,
+        1024
+      ],
+      "rotary_pos_emb": [
+        2,
+        608,
+        1,
+        64
+      ],
+      "attention_mask": [
+        1,
+        608,
+        608
+      ]
+    }
+  },
+  {
+    "chunk": 2,
+    "blocks": [
+      8,
+      11
+    ],
+    "sample_idx": 0,
+    "file": "./model_visual_plugin_matmul_all_blocks_calib_seq608/calib_inputs/chunk_02_sample_000.npz",
+    "source": "random",
+    "shapes": {
+      "hidden_states_in": [
+        1,
+        608,
+        1024
+      ],
+      "rotary_pos_emb": [
+        2,
+        608,
+        1,
+        64
+      ],
+      "attention_mask": [
+        1,
+        608,
+        608
+      ]
+    }
+  },
+  {
+    "chunk": 2,
+    "blocks": [
+      8,
+      11
+    ],
+    "sample_idx": 1,
+    "file": "./model_visual_plugin_matmul_all_blocks_calib_seq608/calib_inputs/chunk_02_sample_001.npz",
+    "source": "random",
+    "shapes": {
+      "hidden_states_in": [
+        1,
+        608,
+        1024
+      ],
+      "rotary_pos_emb": [
+        2,
+        608,
+        1,
+        64
+      ],
+      "attention_mask": [
+        1,
+        608,
+        608
+      ]
+    }
+  },
+  {
+    "chunk": 3,
+    "blocks": [
+      12,
+      15
+    ],
+    "sample_idx": 0,
+    "file": "./model_visual_plugin_matmul_all_blocks_calib_seq608/calib_inputs/chunk_03_sample_000.npz",
+    "source": "random",
+    "shapes": {
+      "hidden_states_in": [
+        1,
+        608,
+        1024
+      ],
+      "rotary_pos_emb": [
+        2,
+        608,
+        1,
+        64
+      ],
+      "attention_mask": [
+        1,
+        608,
+        608
+      ]
+    }
+  },
+  {
+    "chunk": 3,
+    "blocks": [
+      12,
+      15
+    ],
+    "sample_idx": 1,
+    "file": "./model_visual_plugin_matmul_all_blocks_calib_seq608/calib_inputs/chunk_03_sample_001.npz",
+    "source": "random",
+    "shapes": {
+      "hidden_states_in": [
+        1,
+        608,
+        1024
+      ],
+      "rotary_pos_emb": [
+        2,
+        608,
+        1,
+        64
+      ],
+      "attention_mask": [
+        1,
+        608,
+        608
+      ]
+    }
+  },
+  {
+    "chunk": 4,
+    "blocks": [
+      16,
+      19
+    ],
+    "sample_idx": 0,
+    "file": "./model_visual_plugin_matmul_all_blocks_calib_seq608/calib_inputs/chunk_04_sample_000.npz",
+    "source": "random",
+    "shapes": {
+      "hidden_states_in": [
+        1,
+        608,
+        1024
+      ],
+      "rotary_pos_emb": [
+        2,
+        608,
+        1,
+        64
+      ],
+      "attention_mask": [
+        1,
+        608,
+        608
+      ]
+    }
+  },
+  {
+    "chunk": 4,
+    "blocks": [
+      16,
+      19
+    ],
+    "sample_idx": 1,
+    "file": "./model_visual_plugin_matmul_all_blocks_calib_seq608/calib_inputs/chunk_04_sample_001.npz",
+    "source": "random",
+    "shapes": {
+      "hidden_states_in": [
+        1,
+        608,
+        1024
+      ],
+      "rotary_pos_emb": [
+        2,
+        608,
+        1,
+        64
+      ],
+      "attention_mask": [
+        1,
+        608,
+        608
+      ]
+    }
+  },
+  {
+    "chunk": 5,
+    "blocks": [
+      20,
+      23
+    ],
+    "sample_idx": 0,
+    "file": "./model_visual_plugin_matmul_all_blocks_calib_seq608/calib_inputs/chunk_05_sample_000.npz",
+    "source": "random",
+    "shapes": {
+      "hidden_states_in": [
+        1,
+        608,
+        1024
+      ],
+      "rotary_pos_emb": [
+        2,
+        608,
+        1,
+        64
+      ],
+      "attention_mask": [
+        1,
+        608,
+        608
+      ]
+    }
+  },
+  {
+    "chunk": 5,
+    "blocks": [
+      20,
+      23
+    ],
+    "sample_idx": 1,
+    "file": "./model_visual_plugin_matmul_all_blocks_calib_seq608/calib_inputs/chunk_05_sample_001.npz",
+    "source": "random",
+    "shapes": {
+      "hidden_states_in": [
+        1,
+        608,
+        1024
+      ],
+      "rotary_pos_emb": [
+        2,
+        608,
+        1,
+        64
+      ],
+      "attention_mask": [
+        1,
+        608,
+        608
+      ]
+    }
+  }
+]

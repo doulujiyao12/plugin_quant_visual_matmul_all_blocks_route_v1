@@ -1,0 +1,6 @@
+*.pth
+*.onnx
+*.onnx.pb
+*.pb
+*.omc
+*.om

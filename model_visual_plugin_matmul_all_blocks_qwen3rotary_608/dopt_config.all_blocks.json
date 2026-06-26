@@ -1,0 +1,2116 @@
+{
+  "layer_strategy": {
+    "blocks.0.mlp.linear_fc1": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.0.mlp.linear_fc2": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.0.self_attn.o_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.0.self_attn.qkv_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "float"
+    },
+    "blocks.0.self_attn.q_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.0.self_attn.k_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.0.self_attn.v_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.1.mlp.linear_fc1": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.1.mlp.linear_fc2": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.1.self_attn.o_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.1.self_attn.qkv_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "float"
+    },
+    "blocks.1.self_attn.q_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.1.self_attn.k_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.1.self_attn.v_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.2.mlp.linear_fc1": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.2.mlp.linear_fc2": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.2.self_attn.o_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.2.self_attn.qkv_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "float"
+    },
+    "blocks.2.self_attn.q_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.2.self_attn.k_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.2.self_attn.v_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.3.mlp.linear_fc1": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.3.mlp.linear_fc2": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.3.self_attn.o_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.3.self_attn.qkv_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "float"
+    },
+    "blocks.3.self_attn.q_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.3.self_attn.k_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.3.self_attn.v_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.4.mlp.linear_fc1": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.4.mlp.linear_fc2": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.4.self_attn.o_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.4.self_attn.qkv_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "float"
+    },
+    "blocks.4.self_attn.q_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.4.self_attn.k_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.4.self_attn.v_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.5.mlp.linear_fc1": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.5.mlp.linear_fc2": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.5.self_attn.o_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.5.self_attn.qkv_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "float"
+    },
+    "blocks.5.self_attn.q_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.5.self_attn.k_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.5.self_attn.v_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.6.mlp.linear_fc1": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.6.mlp.linear_fc2": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.6.self_attn.o_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.6.self_attn.qkv_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "float"
+    },
+    "blocks.6.self_attn.q_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.6.self_attn.k_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.6.self_attn.v_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.7.mlp.linear_fc1": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.7.mlp.linear_fc2": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.7.self_attn.o_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.7.self_attn.qkv_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "float"
+    },
+    "blocks.7.self_attn.q_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.7.self_attn.k_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.7.self_attn.v_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.8.mlp.linear_fc1": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.8.mlp.linear_fc2": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.8.self_attn.o_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.8.self_attn.qkv_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "float"
+    },
+    "blocks.8.self_attn.q_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.8.self_attn.k_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.8.self_attn.v_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.9.mlp.linear_fc1": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.9.mlp.linear_fc2": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.9.self_attn.o_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.9.self_attn.qkv_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "float"
+    },
+    "blocks.9.self_attn.q_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.9.self_attn.k_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.9.self_attn.v_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.10.mlp.linear_fc1": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.10.mlp.linear_fc2": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.10.self_attn.o_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.10.self_attn.qkv_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "float"
+    },
+    "blocks.10.self_attn.q_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.10.self_attn.k_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.10.self_attn.v_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.11.mlp.linear_fc1": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.11.mlp.linear_fc2": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.11.self_attn.o_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.11.self_attn.qkv_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "float"
+    },
+    "blocks.11.self_attn.q_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.11.self_attn.k_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.11.self_attn.v_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.12.mlp.linear_fc1": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.12.mlp.linear_fc2": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.12.self_attn.o_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.12.self_attn.qkv_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "float"
+    },
+    "blocks.12.self_attn.q_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.12.self_attn.k_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.12.self_attn.v_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.13.mlp.linear_fc1": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.13.mlp.linear_fc2": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.13.self_attn.o_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.13.self_attn.qkv_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "float"
+    },
+    "blocks.13.self_attn.q_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.13.self_attn.k_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.13.self_attn.v_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.14.mlp.linear_fc1": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.14.mlp.linear_fc2": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.14.self_attn.o_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.14.self_attn.qkv_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "float"
+    },
+    "blocks.14.self_attn.q_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.14.self_attn.k_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.14.self_attn.v_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.15.mlp.linear_fc1": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.15.mlp.linear_fc2": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.15.self_attn.o_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.15.self_attn.qkv_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "float"
+    },
+    "blocks.15.self_attn.q_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.15.self_attn.k_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.15.self_attn.v_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.16.mlp.linear_fc1": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.16.mlp.linear_fc2": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.16.self_attn.o_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.16.self_attn.qkv_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "float"
+    },
+    "blocks.16.self_attn.q_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.16.self_attn.k_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.16.self_attn.v_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.17.mlp.linear_fc1": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.17.mlp.linear_fc2": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.17.self_attn.o_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.17.self_attn.qkv_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "float"
+    },
+    "blocks.17.self_attn.q_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.17.self_attn.k_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.17.self_attn.v_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.18.mlp.linear_fc1": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.18.mlp.linear_fc2": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.18.self_attn.o_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.18.self_attn.qkv_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "float"
+    },
+    "blocks.18.self_attn.q_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.18.self_attn.k_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.18.self_attn.v_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.19.mlp.linear_fc1": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.19.mlp.linear_fc2": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.19.self_attn.o_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.19.self_attn.qkv_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "float"
+    },
+    "blocks.19.self_attn.q_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.19.self_attn.k_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.19.self_attn.v_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.20.mlp.linear_fc1": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.20.mlp.linear_fc2": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.20.self_attn.o_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.20.self_attn.qkv_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "float"
+    },
+    "blocks.20.self_attn.q_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.20.self_attn.k_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.20.self_attn.v_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.21.mlp.linear_fc1": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.21.mlp.linear_fc2": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.21.self_attn.o_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.21.self_attn.qkv_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "float"
+    },
+    "blocks.21.self_attn.q_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.21.self_attn.k_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.21.self_attn.v_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.22.mlp.linear_fc1": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.22.mlp.linear_fc2": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.22.self_attn.o_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.22.self_attn.qkv_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "float"
+    },
+    "blocks.22.self_attn.q_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.22.self_attn.k_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.22.self_attn.v_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.23.mlp.linear_fc1": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.23.mlp.linear_fc2": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.23.self_attn.o_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.23.self_attn.qkv_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "float"
+    },
+    "blocks.23.self_attn.q_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.23.self_attn.k_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    },
+    "blocks.23.self_attn.v_proj": {
+      "type": "<class 'torch.nn.modules.linear.Linear'>",
+      "quant_strategy": "Quant_aigc_ptq",
+      "weight": {
+        "bit": 8,
+        "group_size": 128,
+        "weight_algo": "min_max"
+      },
+      "input": {
+        "bit": 8,
+        "input_algo": "min_max",
+        "unsigned_quant": true
+      }
+    }
+  }
+}

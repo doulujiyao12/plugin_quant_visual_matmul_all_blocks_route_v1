@@ -1,0 +1,1874 @@
+[
+  {
+    "block": 0,
+    "module": "self_attn.q_proj",
+    "source": "0.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 0,
+    "module": "self_attn.k_proj",
+    "source": "0.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 0,
+    "module": "self_attn.v_proj",
+    "source": "0.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 0,
+    "module": "self_attn.o_proj",
+    "source": "0.attn.proj",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 0,
+    "module": "mlp.linear_fc1",
+    "source": "0.mlp.linear_fc1",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      4096,
+      1024
+    ]
+  },
+  {
+    "block": 0,
+    "module": "mlp.linear_fc2",
+    "source": "0.mlp.linear_fc2",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 32,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      4096
+    ]
+  },
+  {
+    "block": 1,
+    "module": "self_attn.q_proj",
+    "source": "1.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 1,
+    "module": "self_attn.k_proj",
+    "source": "1.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 1,
+    "module": "self_attn.v_proj",
+    "source": "1.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 1,
+    "module": "self_attn.o_proj",
+    "source": "1.attn.proj",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 1,
+    "module": "mlp.linear_fc1",
+    "source": "1.mlp.linear_fc1",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      4096,
+      1024
+    ]
+  },
+  {
+    "block": 1,
+    "module": "mlp.linear_fc2",
+    "source": "1.mlp.linear_fc2",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 32,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      4096
+    ]
+  },
+  {
+    "block": 2,
+    "module": "self_attn.q_proj",
+    "source": "2.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 2,
+    "module": "self_attn.k_proj",
+    "source": "2.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 2,
+    "module": "self_attn.v_proj",
+    "source": "2.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 2,
+    "module": "self_attn.o_proj",
+    "source": "2.attn.proj",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 2,
+    "module": "mlp.linear_fc1",
+    "source": "2.mlp.linear_fc1",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      4096,
+      1024
+    ]
+  },
+  {
+    "block": 2,
+    "module": "mlp.linear_fc2",
+    "source": "2.mlp.linear_fc2",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 32,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      4096
+    ]
+  },
+  {
+    "block": 3,
+    "module": "self_attn.q_proj",
+    "source": "3.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 3,
+    "module": "self_attn.k_proj",
+    "source": "3.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 3,
+    "module": "self_attn.v_proj",
+    "source": "3.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 3,
+    "module": "self_attn.o_proj",
+    "source": "3.attn.proj",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 3,
+    "module": "mlp.linear_fc1",
+    "source": "3.mlp.linear_fc1",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      4096,
+      1024
+    ]
+  },
+  {
+    "block": 3,
+    "module": "mlp.linear_fc2",
+    "source": "3.mlp.linear_fc2",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 32,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      4096
+    ]
+  },
+  {
+    "block": 4,
+    "module": "self_attn.q_proj",
+    "source": "4.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 4,
+    "module": "self_attn.k_proj",
+    "source": "4.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 4,
+    "module": "self_attn.v_proj",
+    "source": "4.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 4,
+    "module": "self_attn.o_proj",
+    "source": "4.attn.proj",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 4,
+    "module": "mlp.linear_fc1",
+    "source": "4.mlp.linear_fc1",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      4096,
+      1024
+    ]
+  },
+  {
+    "block": 4,
+    "module": "mlp.linear_fc2",
+    "source": "4.mlp.linear_fc2",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 32,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      4096
+    ]
+  },
+  {
+    "block": 5,
+    "module": "self_attn.q_proj",
+    "source": "5.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 5,
+    "module": "self_attn.k_proj",
+    "source": "5.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 5,
+    "module": "self_attn.v_proj",
+    "source": "5.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 5,
+    "module": "self_attn.o_proj",
+    "source": "5.attn.proj",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 5,
+    "module": "mlp.linear_fc1",
+    "source": "5.mlp.linear_fc1",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      4096,
+      1024
+    ]
+  },
+  {
+    "block": 5,
+    "module": "mlp.linear_fc2",
+    "source": "5.mlp.linear_fc2",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 32,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      4096
+    ]
+  },
+  {
+    "block": 6,
+    "module": "self_attn.q_proj",
+    "source": "6.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 6,
+    "module": "self_attn.k_proj",
+    "source": "6.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 6,
+    "module": "self_attn.v_proj",
+    "source": "6.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 6,
+    "module": "self_attn.o_proj",
+    "source": "6.attn.proj",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 6,
+    "module": "mlp.linear_fc1",
+    "source": "6.mlp.linear_fc1",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      4096,
+      1024
+    ]
+  },
+  {
+    "block": 6,
+    "module": "mlp.linear_fc2",
+    "source": "6.mlp.linear_fc2",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 32,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      4096
+    ]
+  },
+  {
+    "block": 7,
+    "module": "self_attn.q_proj",
+    "source": "7.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 7,
+    "module": "self_attn.k_proj",
+    "source": "7.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 7,
+    "module": "self_attn.v_proj",
+    "source": "7.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 7,
+    "module": "self_attn.o_proj",
+    "source": "7.attn.proj",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 7,
+    "module": "mlp.linear_fc1",
+    "source": "7.mlp.linear_fc1",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      4096,
+      1024
+    ]
+  },
+  {
+    "block": 7,
+    "module": "mlp.linear_fc2",
+    "source": "7.mlp.linear_fc2",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 32,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      4096
+    ]
+  },
+  {
+    "block": 8,
+    "module": "self_attn.q_proj",
+    "source": "8.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 8,
+    "module": "self_attn.k_proj",
+    "source": "8.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 8,
+    "module": "self_attn.v_proj",
+    "source": "8.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 8,
+    "module": "self_attn.o_proj",
+    "source": "8.attn.proj",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 8,
+    "module": "mlp.linear_fc1",
+    "source": "8.mlp.linear_fc1",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      4096,
+      1024
+    ]
+  },
+  {
+    "block": 8,
+    "module": "mlp.linear_fc2",
+    "source": "8.mlp.linear_fc2",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 32,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      4096
+    ]
+  },
+  {
+    "block": 9,
+    "module": "self_attn.q_proj",
+    "source": "9.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 9,
+    "module": "self_attn.k_proj",
+    "source": "9.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 9,
+    "module": "self_attn.v_proj",
+    "source": "9.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 9,
+    "module": "self_attn.o_proj",
+    "source": "9.attn.proj",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 9,
+    "module": "mlp.linear_fc1",
+    "source": "9.mlp.linear_fc1",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      4096,
+      1024
+    ]
+  },
+  {
+    "block": 9,
+    "module": "mlp.linear_fc2",
+    "source": "9.mlp.linear_fc2",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 32,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      4096
+    ]
+  },
+  {
+    "block": 10,
+    "module": "self_attn.q_proj",
+    "source": "10.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 10,
+    "module": "self_attn.k_proj",
+    "source": "10.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 10,
+    "module": "self_attn.v_proj",
+    "source": "10.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 10,
+    "module": "self_attn.o_proj",
+    "source": "10.attn.proj",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 10,
+    "module": "mlp.linear_fc1",
+    "source": "10.mlp.linear_fc1",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      4096,
+      1024
+    ]
+  },
+  {
+    "block": 10,
+    "module": "mlp.linear_fc2",
+    "source": "10.mlp.linear_fc2",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 32,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      4096
+    ]
+  },
+  {
+    "block": 11,
+    "module": "self_attn.q_proj",
+    "source": "11.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 11,
+    "module": "self_attn.k_proj",
+    "source": "11.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 11,
+    "module": "self_attn.v_proj",
+    "source": "11.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 11,
+    "module": "self_attn.o_proj",
+    "source": "11.attn.proj",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 11,
+    "module": "mlp.linear_fc1",
+    "source": "11.mlp.linear_fc1",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      4096,
+      1024
+    ]
+  },
+  {
+    "block": 11,
+    "module": "mlp.linear_fc2",
+    "source": "11.mlp.linear_fc2",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 32,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      4096
+    ]
+  },
+  {
+    "block": 12,
+    "module": "self_attn.q_proj",
+    "source": "12.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 12,
+    "module": "self_attn.k_proj",
+    "source": "12.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 12,
+    "module": "self_attn.v_proj",
+    "source": "12.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 12,
+    "module": "self_attn.o_proj",
+    "source": "12.attn.proj",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 12,
+    "module": "mlp.linear_fc1",
+    "source": "12.mlp.linear_fc1",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      4096,
+      1024
+    ]
+  },
+  {
+    "block": 12,
+    "module": "mlp.linear_fc2",
+    "source": "12.mlp.linear_fc2",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 32,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      4096
+    ]
+  },
+  {
+    "block": 13,
+    "module": "self_attn.q_proj",
+    "source": "13.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 13,
+    "module": "self_attn.k_proj",
+    "source": "13.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 13,
+    "module": "self_attn.v_proj",
+    "source": "13.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 13,
+    "module": "self_attn.o_proj",
+    "source": "13.attn.proj",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 13,
+    "module": "mlp.linear_fc1",
+    "source": "13.mlp.linear_fc1",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      4096,
+      1024
+    ]
+  },
+  {
+    "block": 13,
+    "module": "mlp.linear_fc2",
+    "source": "13.mlp.linear_fc2",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 32,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      4096
+    ]
+  },
+  {
+    "block": 14,
+    "module": "self_attn.q_proj",
+    "source": "14.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 14,
+    "module": "self_attn.k_proj",
+    "source": "14.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 14,
+    "module": "self_attn.v_proj",
+    "source": "14.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 14,
+    "module": "self_attn.o_proj",
+    "source": "14.attn.proj",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 14,
+    "module": "mlp.linear_fc1",
+    "source": "14.mlp.linear_fc1",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      4096,
+      1024
+    ]
+  },
+  {
+    "block": 14,
+    "module": "mlp.linear_fc2",
+    "source": "14.mlp.linear_fc2",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 32,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      4096
+    ]
+  },
+  {
+    "block": 15,
+    "module": "self_attn.q_proj",
+    "source": "15.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 15,
+    "module": "self_attn.k_proj",
+    "source": "15.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 15,
+    "module": "self_attn.v_proj",
+    "source": "15.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 15,
+    "module": "self_attn.o_proj",
+    "source": "15.attn.proj",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 15,
+    "module": "mlp.linear_fc1",
+    "source": "15.mlp.linear_fc1",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      4096,
+      1024
+    ]
+  },
+  {
+    "block": 15,
+    "module": "mlp.linear_fc2",
+    "source": "15.mlp.linear_fc2",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 32,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      4096
+    ]
+  },
+  {
+    "block": 16,
+    "module": "self_attn.q_proj",
+    "source": "16.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 16,
+    "module": "self_attn.k_proj",
+    "source": "16.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 16,
+    "module": "self_attn.v_proj",
+    "source": "16.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 16,
+    "module": "self_attn.o_proj",
+    "source": "16.attn.proj",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 16,
+    "module": "mlp.linear_fc1",
+    "source": "16.mlp.linear_fc1",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      4096,
+      1024
+    ]
+  },
+  {
+    "block": 16,
+    "module": "mlp.linear_fc2",
+    "source": "16.mlp.linear_fc2",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 32,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      4096
+    ]
+  },
+  {
+    "block": 17,
+    "module": "self_attn.q_proj",
+    "source": "17.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 17,
+    "module": "self_attn.k_proj",
+    "source": "17.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 17,
+    "module": "self_attn.v_proj",
+    "source": "17.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 17,
+    "module": "self_attn.o_proj",
+    "source": "17.attn.proj",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 17,
+    "module": "mlp.linear_fc1",
+    "source": "17.mlp.linear_fc1",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      4096,
+      1024
+    ]
+  },
+  {
+    "block": 17,
+    "module": "mlp.linear_fc2",
+    "source": "17.mlp.linear_fc2",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 32,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      4096
+    ]
+  },
+  {
+    "block": 18,
+    "module": "self_attn.q_proj",
+    "source": "18.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 18,
+    "module": "self_attn.k_proj",
+    "source": "18.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 18,
+    "module": "self_attn.v_proj",
+    "source": "18.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 18,
+    "module": "self_attn.o_proj",
+    "source": "18.attn.proj",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 18,
+    "module": "mlp.linear_fc1",
+    "source": "18.mlp.linear_fc1",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      4096,
+      1024
+    ]
+  },
+  {
+    "block": 18,
+    "module": "mlp.linear_fc2",
+    "source": "18.mlp.linear_fc2",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 32,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      4096
+    ]
+  },
+  {
+    "block": 19,
+    "module": "self_attn.q_proj",
+    "source": "19.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 19,
+    "module": "self_attn.k_proj",
+    "source": "19.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 19,
+    "module": "self_attn.v_proj",
+    "source": "19.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 19,
+    "module": "self_attn.o_proj",
+    "source": "19.attn.proj",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 19,
+    "module": "mlp.linear_fc1",
+    "source": "19.mlp.linear_fc1",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      4096,
+      1024
+    ]
+  },
+  {
+    "block": 19,
+    "module": "mlp.linear_fc2",
+    "source": "19.mlp.linear_fc2",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 32,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      4096
+    ]
+  },
+  {
+    "block": 20,
+    "module": "self_attn.q_proj",
+    "source": "20.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 20,
+    "module": "self_attn.k_proj",
+    "source": "20.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 20,
+    "module": "self_attn.v_proj",
+    "source": "20.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 20,
+    "module": "self_attn.o_proj",
+    "source": "20.attn.proj",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 20,
+    "module": "mlp.linear_fc1",
+    "source": "20.mlp.linear_fc1",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      4096,
+      1024
+    ]
+  },
+  {
+    "block": 20,
+    "module": "mlp.linear_fc2",
+    "source": "20.mlp.linear_fc2",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 32,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      4096
+    ]
+  },
+  {
+    "block": 21,
+    "module": "self_attn.q_proj",
+    "source": "21.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 21,
+    "module": "self_attn.k_proj",
+    "source": "21.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 21,
+    "module": "self_attn.v_proj",
+    "source": "21.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 21,
+    "module": "self_attn.o_proj",
+    "source": "21.attn.proj",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 21,
+    "module": "mlp.linear_fc1",
+    "source": "21.mlp.linear_fc1",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      4096,
+      1024
+    ]
+  },
+  {
+    "block": 21,
+    "module": "mlp.linear_fc2",
+    "source": "21.mlp.linear_fc2",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 32,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      4096
+    ]
+  },
+  {
+    "block": 22,
+    "module": "self_attn.q_proj",
+    "source": "22.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 22,
+    "module": "self_attn.k_proj",
+    "source": "22.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 22,
+    "module": "self_attn.v_proj",
+    "source": "22.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 22,
+    "module": "self_attn.o_proj",
+    "source": "22.attn.proj",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 22,
+    "module": "mlp.linear_fc1",
+    "source": "22.mlp.linear_fc1",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      4096,
+      1024
+    ]
+  },
+  {
+    "block": 22,
+    "module": "mlp.linear_fc2",
+    "source": "22.mlp.linear_fc2",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 32,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      4096
+    ]
+  },
+  {
+    "block": 23,
+    "module": "self_attn.q_proj",
+    "source": "23.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 23,
+    "module": "self_attn.k_proj",
+    "source": "23.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 23,
+    "module": "self_attn.v_proj",
+    "source": "23.attn.qkv",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 23,
+    "module": "self_attn.o_proj",
+    "source": "23.attn.proj",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "block": 23,
+    "module": "mlp.linear_fc1",
+    "source": "23.mlp.linear_fc1",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 8,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      4096,
+      1024
+    ]
+  },
+  {
+    "block": 23,
+    "module": "mlp.linear_fc2",
+    "source": "23.mlp.linear_fc2",
+    "bits": 4,
+    "group_size": 128,
+    "num_groups": 32,
+    "zero_mode": "packed_qzeros_plus_1",
+    "shape": [
+      1024,
+      4096
+    ]
+  }
+]

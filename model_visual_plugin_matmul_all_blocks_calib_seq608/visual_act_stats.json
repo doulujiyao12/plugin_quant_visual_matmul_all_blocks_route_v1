@@ -1,0 +1,2450 @@
+{
+  "blocks.0.mlp.linear_fc1": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -8.8984375,
+    "max": 6.29296875,
+    "absmax": 8.8984375,
+    "scale": 0.00027156704916531875,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.0.mlp.linear_fc2": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -0.1700439453125,
+    "max": 4.2265625,
+    "absmax": 4.2265625,
+    "scale": 0.00012898838770714438,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        4096
+      ]
+    ]
+  },
+  "blocks.0.self_attn.k_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -13.3203125,
+    "max": 12.84375,
+    "absmax": 13.3203125,
+    "scale": 0.00040651608325449384,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.0.self_attn.o_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -1.3349609375,
+    "max": 2.083984375,
+    "absmax": 2.083984375,
+    "scale": 6.360009689626758e-05,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.0.self_attn.q_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -13.3203125,
+    "max": 12.84375,
+    "absmax": 13.3203125,
+    "scale": 0.00040651608325449384,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.0.self_attn.v_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -13.3203125,
+    "max": 12.84375,
+    "absmax": 13.3203125,
+    "scale": 0.00040651608325449384,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.1.mlp.linear_fc1": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -10.65625,
+    "max": 6.75,
+    "absmax": 10.65625,
+    "scale": 0.0003252128666035951,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.1.mlp.linear_fc2": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -0.1700439453125,
+    "max": 5.96875,
+    "absmax": 5.96875,
+    "scale": 0.00018215735343485824,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        4096
+      ]
+    ]
+  },
+  "blocks.1.self_attn.k_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -3.8125,
+    "max": 4.5078125,
+    "absmax": 4.5078125,
+    "scale": 0.0001375717184972686,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.1.self_attn.o_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -2.365234375,
+    "max": 1.9296875,
+    "absmax": 2.365234375,
+    "scale": 7.218342768639179e-05,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.1.self_attn.q_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -3.8125,
+    "max": 4.5078125,
+    "absmax": 4.5078125,
+    "scale": 0.0001375717184972686,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.1.self_attn.v_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -3.8125,
+    "max": 4.5078125,
+    "absmax": 4.5078125,
+    "scale": 0.0001375717184972686,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.10.mlp.linear_fc1": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -7.14453125,
+    "max": 4.3671875,
+    "absmax": 7.14453125,
+    "scale": 0.00021804044465468308,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.10.mlp.linear_fc2": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -0.1700439453125,
+    "max": 2.267578125,
+    "absmax": 2.267578125,
+    "scale": 6.920310449537644e-05,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        4096
+      ]
+    ]
+  },
+  "blocks.10.self_attn.k_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -6.17578125,
+    "max": 5.20703125,
+    "absmax": 6.17578125,
+    "scale": 0.0001884756385998108,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.10.self_attn.o_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -3.009765625,
+    "max": 2.75390625,
+    "absmax": 3.009765625,
+    "scale": 9.185356074709312e-05,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.10.self_attn.q_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -6.17578125,
+    "max": 5.20703125,
+    "absmax": 6.17578125,
+    "scale": 0.0001884756385998108,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.10.self_attn.v_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -6.17578125,
+    "max": 5.20703125,
+    "absmax": 6.17578125,
+    "scale": 0.0001884756385998108,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.11.mlp.linear_fc1": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -7.25390625,
+    "max": 4.68359375,
+    "absmax": 7.25390625,
+    "scale": 0.00022137840662862025,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.11.mlp.linear_fc2": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -0.1700439453125,
+    "max": 2.3203125,
+    "absmax": 2.3203125,
+    "scale": 7.081247901852474e-05,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        4096
+      ]
+    ]
+  },
+  "blocks.11.self_attn.k_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -5.1171875,
+    "max": 5.3359375,
+    "absmax": 5.3359375,
+    "scale": 0.00016284485915707877,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.11.self_attn.o_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -2.337890625,
+    "max": 1.953125,
+    "absmax": 2.337890625,
+    "scale": 7.13489371929075e-05,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.11.self_attn.q_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -5.1171875,
+    "max": 5.3359375,
+    "absmax": 5.3359375,
+    "scale": 0.00016284485915707877,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.11.self_attn.v_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -5.1171875,
+    "max": 5.3359375,
+    "absmax": 5.3359375,
+    "scale": 0.00016284485915707877,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.12.mlp.linear_fc1": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -6.44140625,
+    "max": 5.09375,
+    "absmax": 6.44140625,
+    "scale": 0.00019658211767937254,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.12.mlp.linear_fc2": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -0.1700439453125,
+    "max": 3.31640625,
+    "absmax": 3.31640625,
+    "scale": 0.00010121177556688131,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        4096
+      ]
+    ]
+  },
+  "blocks.12.self_attn.k_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -8.8046875,
+    "max": 9.109375,
+    "absmax": 9.109375,
+    "scale": 0.00027800454725791194,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.12.self_attn.o_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -0.6796875,
+    "max": 1.21875,
+    "absmax": 1.21875,
+    "scale": 3.719443342387158e-05,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.12.self_attn.q_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -8.8046875,
+    "max": 9.109375,
+    "absmax": 9.109375,
+    "scale": 0.00027800454725791194,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.12.self_attn.v_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -8.8046875,
+    "max": 9.109375,
+    "absmax": 9.109375,
+    "scale": 0.00027800454725791194,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.13.mlp.linear_fc1": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -11.1328125,
+    "max": 5.18359375,
+    "absmax": 11.1328125,
+    "scale": 0.00033975684377575,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.13.mlp.linear_fc2": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -0.1700439453125,
+    "max": 6.5234375,
+    "absmax": 6.5234375,
+    "scale": 0.00019908558915982544,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        4096
+      ]
+    ]
+  },
+  "blocks.13.self_attn.k_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -7.2890625,
+    "max": 8.9453125,
+    "absmax": 8.9453125,
+    "scale": 0.00027299760429700613,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.13.self_attn.o_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -2.25,
+    "max": 2.587890625,
+    "absmax": 2.587890625,
+    "scale": 7.89785645619068e-05,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.13.self_attn.q_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -7.2890625,
+    "max": 8.9453125,
+    "absmax": 8.9453125,
+    "scale": 0.00027299760429700613,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.13.self_attn.v_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -7.2890625,
+    "max": 8.9453125,
+    "absmax": 8.9453125,
+    "scale": 0.00027299760429700613,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.14.mlp.linear_fc1": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -24.0,
+    "max": 20.015625,
+    "absmax": 24.0,
+    "scale": 0.0007324442274239326,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.14.mlp.linear_fc2": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -0.1700439453125,
+    "max": 4.05859375,
+    "absmax": 4.05859375,
+    "scale": 0.00012386223181859798,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        4096
+      ]
+    ]
+  },
+  "blocks.14.self_attn.k_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -8.109375,
+    "max": 9.8125,
+    "absmax": 9.8125,
+    "scale": 0.00029946287423322245,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.14.self_attn.o_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -2.30078125,
+    "max": 2.279296875,
+    "absmax": 2.30078125,
+    "scale": 7.021641438032166e-05,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.14.self_attn.q_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -8.109375,
+    "max": 9.8125,
+    "absmax": 9.8125,
+    "scale": 0.00029946287423322245,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.14.self_attn.v_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -8.109375,
+    "max": 9.8125,
+    "absmax": 9.8125,
+    "scale": 0.00029946287423322245,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.15.mlp.linear_fc1": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -48.0,
+    "max": 52.03125,
+    "absmax": 52.03125,
+    "scale": 0.0015879161961729789,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.15.mlp.linear_fc2": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -0.1700439453125,
+    "max": 10.6328125,
+    "absmax": 10.6328125,
+    "scale": 0.0003244975890377514,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        4096
+      ]
+    ]
+  },
+  "blocks.15.self_attn.k_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -6.53515625,
+    "max": 5.25390625,
+    "absmax": 6.53515625,
+    "scale": 0.00019944322794274727,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.15.self_attn.o_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -2.541015625,
+    "max": 2.578125,
+    "absmax": 2.578125,
+    "scale": 7.868053224280526e-05,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.15.self_attn.q_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -6.53515625,
+    "max": 5.25390625,
+    "absmax": 6.53515625,
+    "scale": 0.00019944322794274727,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.15.self_attn.v_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -6.53515625,
+    "max": 5.25390625,
+    "absmax": 6.53515625,
+    "scale": 0.00019944322794274727,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.16.mlp.linear_fc1": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -29.578125,
+    "max": 26.296875,
+    "absmax": 29.578125,
+    "scale": 0.0009026802880947295,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.16.mlp.linear_fc2": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -0.1700439453125,
+    "max": 10.796875,
+    "absmax": 10.796875,
+    "scale": 0.0003295045319986572,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        4096
+      ]
+    ]
+  },
+  "blocks.16.self_attn.k_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -12.671875,
+    "max": 8.6796875,
+    "absmax": 12.671875,
+    "scale": 0.00038672673726615193,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.16.self_attn.o_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -1.5029296875,
+    "max": 1.9130859375,
+    "absmax": 1.9130859375,
+    "scale": 5.838453131199072e-05,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.16.self_attn.q_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -12.671875,
+    "max": 8.6796875,
+    "absmax": 12.671875,
+    "scale": 0.00038672673726615193,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.16.self_attn.v_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -12.671875,
+    "max": 8.6796875,
+    "absmax": 12.671875,
+    "scale": 0.00038672673726615193,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.17.mlp.linear_fc1": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -22.578125,
+    "max": 27.3125,
+    "absmax": 27.3125,
+    "scale": 0.0008335367900631734,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.17.mlp.linear_fc2": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -0.1700439453125,
+    "max": 10.5625,
+    "absmax": 10.5625,
+    "scale": 0.00032235175634022034,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        4096
+      ]
+    ]
+  },
+  "blocks.17.self_attn.k_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -10.71875,
+    "max": 6.88671875,
+    "absmax": 10.71875,
+    "scale": 0.00032712027344584493,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.17.self_attn.o_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -4.44140625,
+    "max": 3.56640625,
+    "absmax": 4.44140625,
+    "scale": 0.00013554509872737815,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.17.self_attn.q_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -10.71875,
+    "max": 6.88671875,
+    "absmax": 10.71875,
+    "scale": 0.00032712027344584493,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.17.self_attn.v_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -10.71875,
+    "max": 6.88671875,
+    "absmax": 10.71875,
+    "scale": 0.00032712027344584493,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.18.mlp.linear_fc1": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -54.28125,
+    "max": 40.15625,
+    "absmax": 54.28125,
+    "scale": 0.0016565828424939726,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.18.mlp.linear_fc2": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -0.1700439453125,
+    "max": 20.546875,
+    "absmax": 20.546875,
+    "scale": 0.0006270599993896298,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        4096
+      ]
+    ]
+  },
+  "blocks.18.self_attn.k_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -12.203125,
+    "max": 11.1484375,
+    "absmax": 12.203125,
+    "scale": 0.0003724211859492782,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.18.self_attn.o_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -4.31640625,
+    "max": 5.45703125,
+    "absmax": 5.45703125,
+    "scale": 0.0001665404599139378,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.18.self_attn.q_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -12.203125,
+    "max": 11.1484375,
+    "absmax": 12.203125,
+    "scale": 0.0003724211859492782,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.18.self_attn.v_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -12.203125,
+    "max": 11.1484375,
+    "absmax": 12.203125,
+    "scale": 0.0003724211859492782,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.19.mlp.linear_fc1": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -55.90625,
+    "max": 45.9375,
+    "absmax": 55.90625,
+    "scale": 0.0017061754203924681,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.19.mlp.linear_fc2": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -0.1700439453125,
+    "max": 11.1953125,
+    "absmax": 11.1953125,
+    "scale": 0.0003416642506179998,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        4096
+      ]
+    ]
+  },
+  "blocks.19.self_attn.k_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -9.78125,
+    "max": 10.015625,
+    "absmax": 10.015625,
+    "scale": 0.00030566194647053437,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.19.self_attn.o_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -3.365234375,
+    "max": 4.8046875,
+    "absmax": 4.8046875,
+    "scale": 0.00014663190099795527,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.19.self_attn.q_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -9.78125,
+    "max": 10.015625,
+    "absmax": 10.015625,
+    "scale": 0.00030566194647053437,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.19.self_attn.v_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -9.78125,
+    "max": 10.015625,
+    "absmax": 10.015625,
+    "scale": 0.00030566194647053437,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.2.mlp.linear_fc1": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -5.2109375,
+    "max": 6.86328125,
+    "absmax": 6.86328125,
+    "scale": 0.00020945711386455886,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.2.mlp.linear_fc2": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -0.1700439453125,
+    "max": 26.578125,
+    "absmax": 26.578125,
+    "scale": 0.0008111247596667379,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        4096
+      ]
+    ]
+  },
+  "blocks.2.self_attn.k_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -3.0,
+    "max": 3.638671875,
+    "absmax": 3.638671875,
+    "scale": 0.00011104684209723197,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.2.self_attn.o_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -1.2587890625,
+    "max": 0.8681640625,
+    "absmax": 1.2587890625,
+    "scale": 3.841636593218787e-05,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.2.self_attn.q_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -3.0,
+    "max": 3.638671875,
+    "absmax": 3.638671875,
+    "scale": 0.00011104684209723197,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.2.self_attn.v_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -3.0,
+    "max": 3.638671875,
+    "absmax": 3.638671875,
+    "scale": 0.00011104684209723197,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.20.mlp.linear_fc1": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -45.15625,
+    "max": 62.0625,
+    "absmax": 62.0625,
+    "scale": 0.0018940549943540757,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.20.mlp.linear_fc2": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -0.1700439453125,
+    "max": 56.5,
+    "absmax": 56.5,
+    "scale": 0.0017242957853938414,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        4096
+      ]
+    ]
+  },
+  "blocks.20.self_attn.k_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -10.203125,
+    "max": 13.0859375,
+    "absmax": 13.0859375,
+    "scale": 0.000399363307596057,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.20.self_attn.o_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -3.490234375,
+    "max": 2.517578125,
+    "absmax": 3.490234375,
+    "scale": 0.00010651675084688863,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.20.self_attn.q_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -10.203125,
+    "max": 13.0859375,
+    "absmax": 13.0859375,
+    "scale": 0.000399363307596057,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.20.self_attn.v_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -10.203125,
+    "max": 13.0859375,
+    "absmax": 13.0859375,
+    "scale": 0.000399363307596057,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.21.mlp.linear_fc1": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -113.6875,
+    "max": 48.375,
+    "absmax": 113.6875,
+    "scale": 0.0034695730460524306,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.21.mlp.linear_fc2": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -0.1700439453125,
+    "max": 18.828125,
+    "absmax": 18.828125,
+    "scale": 0.0005746063112277597,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        4096
+      ]
+    ]
+  },
+  "blocks.21.self_attn.k_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -13.25,
+    "max": 5.859375,
+    "absmax": 13.25,
+    "scale": 0.0004043702505569628,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.21.self_attn.o_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -5.79296875,
+    "max": 9.578125,
+    "absmax": 9.578125,
+    "scale": 0.0002923100985747856,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.21.self_attn.q_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -13.25,
+    "max": 5.859375,
+    "absmax": 13.25,
+    "scale": 0.0004043702505569628,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.21.self_attn.v_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -13.25,
+    "max": 5.859375,
+    "absmax": 13.25,
+    "scale": 0.0004043702505569628,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.22.mlp.linear_fc1": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -67.875,
+    "max": 40.28125,
+    "absmax": 67.875,
+    "scale": 0.0020714438306833095,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.22.mlp.linear_fc2": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -0.1700439453125,
+    "max": 11.375,
+    "absmax": 11.375,
+    "scale": 0.00034714804528946806,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        4096
+      ]
+    ]
+  },
+  "blocks.22.self_attn.k_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -11.7265625,
+    "max": 5.43359375,
+    "absmax": 11.7265625,
+    "scale": 0.00035787720877712335,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.22.self_attn.o_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -4.0234375,
+    "max": 5.26171875,
+    "absmax": 5.26171875,
+    "scale": 0.0001605798135319071,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.22.self_attn.q_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -11.7265625,
+    "max": 5.43359375,
+    "absmax": 11.7265625,
+    "scale": 0.00035787720877712335,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.22.self_attn.v_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -11.7265625,
+    "max": 5.43359375,
+    "absmax": 11.7265625,
+    "scale": 0.00035787720877712335,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.23.mlp.linear_fc1": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -91.625,
+    "max": 52.9375,
+    "absmax": 91.625,
+    "scale": 0.0027962584307382426,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.23.mlp.linear_fc2": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -0.1700439453125,
+    "max": 75.6875,
+    "absmax": 75.6875,
+    "scale": 0.0023098696859645373,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        4096
+      ]
+    ]
+  },
+  "blocks.23.self_attn.k_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -13.0546875,
+    "max": 5.78515625,
+    "absmax": 13.0546875,
+    "scale": 0.0003984096041749321,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.23.self_attn.o_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -3.15625,
+    "max": 3.802734375,
+    "absmax": 3.802734375,
+    "scale": 0.00011605378505813776,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.23.self_attn.q_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -13.0546875,
+    "max": 5.78515625,
+    "absmax": 13.0546875,
+    "scale": 0.0003984096041749321,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.23.self_attn.v_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -13.0546875,
+    "max": 5.78515625,
+    "absmax": 13.0546875,
+    "scale": 0.0003984096041749321,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.3.mlp.linear_fc1": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -6.71875,
+    "max": 29.875,
+    "absmax": 29.875,
+    "scale": 0.0009117404705954161,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.3.mlp.linear_fc2": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -0.1700439453125,
+    "max": 10.5859375,
+    "absmax": 10.5859375,
+    "scale": 0.000323067033906064,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        4096
+      ]
+    ]
+  },
+  "blocks.3.self_attn.k_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -4.33203125,
+    "max": 11.5234375,
+    "absmax": 11.5234375,
+    "scale": 0.0003516781365398114,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.3.self_attn.o_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -1.4970703125,
+    "max": 1.4208984375,
+    "absmax": 1.4970703125,
+    "scale": 4.568835451826533e-05,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.3.self_attn.q_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -4.33203125,
+    "max": 11.5234375,
+    "absmax": 11.5234375,
+    "scale": 0.0003516781365398114,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.3.self_attn.v_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -4.33203125,
+    "max": 11.5234375,
+    "absmax": 11.5234375,
+    "scale": 0.0003516781365398114,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.4.mlp.linear_fc1": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -7.96484375,
+    "max": 6.1875,
+    "absmax": 7.96484375,
+    "scale": 0.00024307515945921202,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.4.mlp.linear_fc2": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -0.1700439453125,
+    "max": 4.296875,
+    "absmax": 4.296875,
+    "scale": 0.00013113422040467545,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        4096
+      ]
+    ]
+  },
+  "blocks.4.self_attn.k_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -6.28515625,
+    "max": 5.55859375,
+    "absmax": 6.28515625,
+    "scale": 0.00019181360057374797,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.4.self_attn.o_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -0.939453125,
+    "max": 0.5498046875,
+    "absmax": 0.939453125,
+    "scale": 2.8670709097567676e-05,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.4.self_attn.q_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -6.28515625,
+    "max": 5.55859375,
+    "absmax": 6.28515625,
+    "scale": 0.00019181360057374797,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.4.self_attn.v_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -6.28515625,
+    "max": 5.55859375,
+    "absmax": 6.28515625,
+    "scale": 0.00019181360057374797,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.5.mlp.linear_fc1": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -7.1484375,
+    "max": 3.78515625,
+    "absmax": 7.1484375,
+    "scale": 0.00021815965758232369,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.5.mlp.linear_fc2": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -0.1700439453125,
+    "max": 3.095703125,
+    "absmax": 3.095703125,
+    "scale": 9.447624515518662e-05,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        4096
+      ]
+    ]
+  },
+  "blocks.5.self_attn.k_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -7.6484375,
+    "max": 6.96875,
+    "absmax": 7.6484375,
+    "scale": 0.00023341891232032228,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.5.self_attn.o_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -1.9541015625,
+    "max": 1.517578125,
+    "absmax": 1.9541015625,
+    "scale": 5.963626705221717e-05,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.5.self_attn.q_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -7.6484375,
+    "max": 6.96875,
+    "absmax": 7.6484375,
+    "scale": 0.00023341891232032228,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.5.self_attn.v_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -7.6484375,
+    "max": 6.96875,
+    "absmax": 7.6484375,
+    "scale": 0.00023341891232032228,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.6.mlp.linear_fc1": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -4.66796875,
+    "max": 4.5390625,
+    "absmax": 4.66796875,
+    "scale": 0.00014245944853053376,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.6.mlp.linear_fc2": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -0.1700439453125,
+    "max": 3.48046875,
+    "absmax": 3.48046875,
+    "scale": 0.0001062187185277871,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        4096
+      ]
+    ]
+  },
+  "blocks.6.self_attn.k_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -5.78125,
+    "max": 4.09765625,
+    "absmax": 5.78125,
+    "scale": 0.00017643513290810877,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.6.self_attn.o_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -2.0859375,
+    "max": 1.955078125,
+    "absmax": 2.0859375,
+    "scale": 6.36597033600879e-05,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.6.self_attn.q_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -5.78125,
+    "max": 4.09765625,
+    "absmax": 5.78125,
+    "scale": 0.00017643513290810877,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.6.self_attn.v_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -5.78125,
+    "max": 4.09765625,
+    "absmax": 5.78125,
+    "scale": 0.00017643513290810877,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.7.mlp.linear_fc1": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -7.7578125,
+    "max": 3.943359375,
+    "absmax": 7.7578125,
+    "scale": 0.00023675687429425946,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.7.mlp.linear_fc2": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -0.1700439453125,
+    "max": 3.111328125,
+    "absmax": 3.111328125,
+    "scale": 9.495309686574908e-05,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        4096
+      ]
+    ]
+  },
+  "blocks.7.self_attn.k_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -4.90625,
+    "max": 3.345703125,
+    "absmax": 4.90625,
+    "scale": 0.00014973143711661122,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.7.self_attn.o_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -1.78125,
+    "max": 1.9287109375,
+    "absmax": 1.9287109375,
+    "scale": 5.886138302255318e-05,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.7.self_attn.q_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -4.90625,
+    "max": 3.345703125,
+    "absmax": 4.90625,
+    "scale": 0.00014973143711661122,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.7.self_attn.v_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -4.90625,
+    "max": 3.345703125,
+    "absmax": 4.90625,
+    "scale": 0.00014973143711661122,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.8.mlp.linear_fc1": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -12.8984375,
+    "max": 3.40625,
+    "absmax": 12.8984375,
+    "scale": 0.0003936410870693075,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.8.mlp.linear_fc2": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -0.1700439453125,
+    "max": 2.861328125,
+    "absmax": 2.861328125,
+    "scale": 8.732346949674978e-05,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        4096
+      ]
+    ]
+  },
+  "blocks.8.self_attn.k_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -6.734375,
+    "max": 6.2265625,
+    "absmax": 6.734375,
+    "scale": 0.0002055230872524186,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.8.self_attn.o_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -0.6953125,
+    "max": 0.900390625,
+    "absmax": 0.900390625,
+    "scale": 2.7478579821161536e-05,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.8.self_attn.q_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -6.734375,
+    "max": 6.2265625,
+    "absmax": 6.734375,
+    "scale": 0.0002055230872524186,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.8.self_attn.v_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -6.734375,
+    "max": 6.2265625,
+    "absmax": 6.734375,
+    "scale": 0.0002055230872524186,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.9.mlp.linear_fc1": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -4.96484375,
+    "max": 4.1953125,
+    "absmax": 4.96484375,
+    "scale": 0.00015151963103122044,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.9.mlp.linear_fc2": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -0.1700439453125,
+    "max": 3.021484375,
+    "absmax": 3.021484375,
+    "scale": 9.221119953001495e-05,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        4096
+      ]
+    ]
+  },
+  "blocks.9.self_attn.k_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -4.98046875,
+    "max": 6.4296875,
+    "absmax": 6.4296875,
+    "scale": 0.0001962244788964507,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.9.self_attn.o_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -2.40234375,
+    "max": 2.232421875,
+    "absmax": 2.40234375,
+    "scale": 7.331595049897763e-05,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.9.self_attn.q_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -4.98046875,
+    "max": 6.4296875,
+    "absmax": 6.4296875,
+    "scale": 0.0001962244788964507,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  },
+  "blocks.9.self_attn.v_proj": {
+    "bit": 16,
+    "unsigned_quant": false,
+    "min": -4.98046875,
+    "max": 6.4296875,
+    "absmax": 6.4296875,
+    "scale": 0.0001962244788964507,
+    "offset": 0.0,
+    "num_samples": 2,
+    "shape_examples": [
+      [
+        1,
+        608,
+        1024
+      ]
+    ]
+  }
+}
